@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Fill in the blank with appropriate preposition<br>The cat is hiding _____ the couch.",
+    "options": ["on", "in", "under"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Fill in the blank with appropriate preposition<br>We will meet you _____ the library at 3 PM.",
+    "options": ["in", "on", "at"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Fill in the blank with appropriate preposition<br>She placed the book _____ the shelf.",
+    "options": ["in", "on", "at"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Fill in the blank with appropriate preposition<br>We arrived ___ the airport two hours early.",
+    "options": ["in", "at", "on", "by"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Fill in the blank with appropriate preposition<br>He was locked ____ the room.",
+    "options": ["at", "on", "in"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6",
+    "question": "What is the prepositional phrase in this sentence:<br> \"The cat is sleeping under the table.\"",
+    "options": ["The cat", "is sleeping", "under the table"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7",
+    "question": "What is the prepositional phrase in this sentence:<br> \"We walked across the bridge.\"",
+    "options": ["We walked", "across the bridge", "the bridge"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "What is the prepositional phrase in this sentence:<br> \"The books are on the shelf.\"",
+    "options": ["The books", "are on the", "on the shelf"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9",
+    "question": "What is the prepositional phrase in this sentence:<br> \"The children ran into the playground.\"",
+    "options": ["The children", "into the playground", "ran into the"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "What is the prepositional phrase in this sentence:<br> \"There is a picture above the fireplace.\"",
+    "options": ["There is a", "is a picture", "above the fireplace"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Which word is a preposition in this sentence:<br> \"The ball rolled under the table.\"",
+    "options": ["ball", "under", "rolled"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Where is the prepositional phrase in this sentence:<br> \"After lunch, we played at the park.\"",
+    "options": ["a) After lunch", "b) we played", "c) at the park", "Both a and c"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Which of these is a preposition?",
+    "options": ["In", "Was", "Had"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Which option has a preposition?",
+    "options": ["Singing", "Loudly", "Between"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q15",
+    "question": "What is the prepositional phrase in this sentence:<br> \"The aeroplane flew through the clouds.\"",
+    "options": ["The aeroplane flew", "flew through the", "through the clouds"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q16",
+    "question": "A preposition shows the relationship between a noun/pronoun and another word in the sentence.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17",
+    "question": "In the sentence \"The cat is under the table,\" the words \"under the table\" form a prepositional phrase.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q18",
+    "question": "Every prepositional phrase must end with a verb.",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19",
+    "question": "In the sentence \"She ran across the road,\" the word \"across\" is a preposition.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q20",
+    "question": "\"Quickly the hill\" is a prepositional phrase.",
+    "options": ["True", "False"],
+    "correct": 1
+  }
+]
